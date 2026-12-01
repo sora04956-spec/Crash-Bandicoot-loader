@@ -1,0 +1,6 @@
+/workspaces/Ps1-emulator-2/build/CMakeFiles/ps1_core.dir
+/workspaces/Ps1-emulator-2/build/CMakeFiles/ps1emu.dir
+/workspaces/Ps1-emulator-2/build/CMakeFiles/ps1_core_tests.dir
+/workspaces/Ps1-emulator-2/build/CMakeFiles/test.dir
+/workspaces/Ps1-emulator-2/build/CMakeFiles/edit_cache.dir
+/workspaces/Ps1-emulator-2/build/CMakeFiles/rebuild_cache.dir
