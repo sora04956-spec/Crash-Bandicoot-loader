@@ -1,0 +1,19 @@
+Start testing: Nov 14 03:13 UTC
+----------------------------------------------------------
+1/1 Testing: ps1_core_tests
+1/1 Test: ps1_core_tests
+Command: "/workspaces/Ps1-emulator-2/build/ps1_core_tests"
+Directory: /workspaces/Ps1-emulator-2/build
+"ps1_core_tests" start time: Nov 14 03:13 UTC
+Output:
+----------------------------------------------------------
+All PS1 core tests passed
+<end of output>
+Test time =   0.01 sec
+----------------------------------------------------------
+Test Passed.
+"ps1_core_tests" end time: Nov 14 03:13 UTC
+"ps1_core_tests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Nov 14 03:13 UTC
