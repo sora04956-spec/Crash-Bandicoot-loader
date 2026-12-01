@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ps1_core_tests.dir/tests/core_tests.cpp.o -o ps1_core_tests  libps1_core.a 
