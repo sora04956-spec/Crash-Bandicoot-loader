@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/ps1emu.dir/src/main.cpp.o -o ps1emu  libps1_core.a 
