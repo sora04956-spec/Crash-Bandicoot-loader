@@ -1,0 +1,2 @@
+/usr/bin/ar qc libps1_core.a CMakeFiles/ps1_core.dir/src/bus.cpp.o CMakeFiles/ps1_core.dir/src/cpu.cpp.o CMakeFiles/ps1_core.dir/src/exe.cpp.o
+/usr/bin/ranlib libps1_core.a
